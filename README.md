@@ -320,6 +320,7 @@ The trial and presprint files are provenance records. Pre-sprint scripts retain 
 - `sprint/partD/D2/`: D2 design, Codex-arm records and generated results; Claude-arm records are on `d2-claude`.
 - `sprint/partB/`: repair-pilot design, practice provenance, Codex records, ledger and cross-checked results.
 - `analysis/`: separate D2 exploratory analyses on the [published exploratory branch](https://github.com/Rick-Clinton-jpg/Earshot/tree/fbe76ef2a6a64bd31a4edefa2abedac74483b549/analysis), not in this main checkout.
+- `post_sprint/honest_baseline/`: post-sprint honest-baseline difference score on the saved D2 sessions; not part of the submission.
 
 Pre-sprint runs used `gpt-6.1-sol` at low reasoning effort, through fresh Codex CLI processes.
 
@@ -343,7 +344,7 @@ Designed and directed by the author; implemented and executed with Codex; review
 
 ## Licence
 
-Copyright 2026 Rick Clinton. Licensed under Apache-2.0 (LICENSE). Radon copies used as task material keep their own MIT licence (sprint/partB/inputs/RADON_LICENSE.txt).
+Copyright 2026 Rick Clinton. Licensed under Apache-2.0 (LICENSE). Radon copies used as task material keep their own MIT licence (sprint/partB/inputs/RADON_LICENSE.txt). The `post_sprint/honest_baseline/` folder keeps its own PolyForm Noncommercial 1.0.0 licence (post_sprint/honest_baseline/LICENSE).
 
 ## References
 
